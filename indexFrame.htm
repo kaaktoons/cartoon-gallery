@@ -1,0 +1,250 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Language" content="en-us">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="GENERATOR" content="Microsoft FrontPage 4.0">
+<meta name="ProgId" content="FrontPage.Editor.Document">
+<title>New Page 2</title>
+<base target="main"><SCRIPT LANGUAGE="JavaScript">
+<!-- Begin
+timeout =0; // Close window after __ number of seconds?
+// 0 = do not close, anything else = number of seconds
+
+function Start(URL, WIDTH, HEIGHT) {
+windowprops = "left=600,top=350,width=" + (WIDTH+50) + ",height=" + (HEIGHT+50);
+
+text = "<html><head><title>Preview</title></head><body bgcolor='white'";
+
+if (timeout != 0) text +=" onLoad=\"setTimeout('window.close()', " + timeout*1000 + ");\"";
+
+text += "><center><img src='" + URL + "'>";
+
+if (timeout != 0) text +="<br><font face='arial, helvetica' size='-1'>Preview closes after " + 
+
+timeout + " seconds.</font>";
+
+text += "</center></body></html>";
+
+preview = window.open("", "preview", windowprops);
+preview.document.open();
+preview.document.write(text);
+preview.document.close();
+}
+//  End -->
+</script><script>
+
+var slideShowSpeed = 2000
+
+var crossFadeDuration = 3
+
+var Pic = new Array()
+
+Pic[0] = 'subhavana.jpg'
+
+Pic[1] = 'sparsh.jpg'
+
+Pic[2] = 'sepalsoft.jpg'
+
+Pic[3] = 'charms.jpg'
+
+Pic[4] = 'donna.jpg'
+
+Pic[5] = 'chetna.jpg'
+
+var t
+
+var j = 0
+
+var p = Pic.length
+
+
+
+var preLoad = new Array()
+
+for (i = 0; i < p; i++){
+
+   preLoad[i] = new Image()
+
+   preLoad[i].src = Pic[i]
+
+}
+
+
+
+function runSlideShow(){
+
+   if (document.all){
+
+      document.images.SlideShow.style.filter="blendTrans(duration=2)"
+
+      document.images.SlideShow.style.filter="blendTrans(duration=crossFadeDuration)"
+
+      document.images.SlideShow.filters.blendTrans.Apply()      
+
+   }
+
+   document.images.SlideShow.src = preLoad[j].src
+
+   if (document.all){
+
+      document.images.SlideShow.filters.blendTrans.Play()
+
+   }
+
+   j = j + 1
+
+   if (j > (p-1)) j=0
+
+   t = setTimeout('runSlideShow()', slideShowSpeed)
+
+}
+
+            </script><script language="JavaScript" fptype="dynamicanimation">
+<!--
+function dynAnimation() {}
+function clickSwapImg() {}
+//-->
+</script>
+<script language="JavaScript1.2" fptype="dynamicanimation" src="../../animate.js">
+</script>
+</head>
+
+<body onLoad="runSlideShow()">
+
+<p style="margin-top: 0; margin-bottom: 0"><map name="FPMap0">
+<area href="contentFrame.htm" shape="rect" coords="1, 1, 189, 99"></map><img border="0" src="e-logo.gif" usemap="#FPMap0" width="190" height="100"></p>
+  <center>
+  <table border="0" width="178" height="706">
+    <tr>
+      <td width="200" height="120">
+        <p style="margin-top: 0; margin-bottom: 0"><img src="charms.jpg" name='SlideShow' width=200 height=80><br>
+        <br>
+        <a href="contentFrame.htm">HOME<img border="0" src="anmbtn.gif" width="62" height="26"></a>
+        </p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#9DECFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="doctors.html">Doctors</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#E8FBFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="hospitals.htm">Hospitals
+        &amp; Clinics</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#9DECFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: capitalize; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="schools.htm" dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2">Crech/Play/Schools</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#E8FBFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="coachinginstitutes.htm">Coaching
+        Inst.</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#9DECFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="parlours&amp;spa.htm">Parlours &amp; Spa</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#E8FBFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: capitalize; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="boutiques&amp;garments.htm" dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2">Boutique/Garments</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#9DECFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="computers.htm">Computers</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#E8FBFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="investment.htm">Investment/Insurance/Tax</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#9DECFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="inverter&amp;batteries.htm">Inverters/Batteries</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#E8FBFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="property.htm">Property/Developers</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#9DECFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="tour&amp;travels.htm">Tour &amp; Travels</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#E8FBFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="pest_control.htm">Pest Control</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#9DECFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="furnishing.htm">Furnishing/Interiors</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#E8FBFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="art_dance_craft.htm">Art/Dance &amp; Craft</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#9DECFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="opticals.htm">Opticals</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#E8FBFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="repair_service.htm">Service &amp; Repairs</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#9DECFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="vets.htm">Vet./Dog
+        Clinic</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#E8FBFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="dry_cleaners.htm">Dry Cleaners</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#9DECFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="vacancies.htm">Vacancies/Recruitment</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#E8FBFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="tiffin.htm">Tiffin/Caterers</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#9DECFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="advertising.htm">Advertising/Publicity</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#E8FBFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="automobiles.htm">Automobiles</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="178" height="27" bgcolor="#9DECFF">
+        <p dynamicanimation="fpAnimformatRolloverFP1" fprolloverstyle="text-transform: uppercase; font-weight: bold" onmouseover="rollIn(this)" onmouseout="rollOut(this)" language="Javascript1.2"><a href="article.htm">Articles/Write-up</a></p>
+      </td>
+    </tr>
+  </table>
+  </center>
+
+</body>
+
+</html>
